@@ -1,0 +1,33 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM8 instead...[0m
+[0;33m--- esp-idf-monitor 1.9.0 on \\.\COM8 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0m--- 0x4200940d: [0;33mapp_main[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m195[0m
+[0m--- 0x40379ee3: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x40375a56: [0;33mpanic_abort[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/panic.c[0m[0m:[1;31m478[0m
+[0m--- 0x40379eed: [0;33mesp_system_abort[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/port/esp_system_chip.c[0m[0m:[1;31m87[0m
+[0m--- 0x403808d9: [0;33mabort[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/newlib/abort.c[0m[0m:[1;31m38[0m
+[0m--- 0x40379ee3: [0;33m_esp_error_check_failed[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/esp_err.c[0m[0m:[1;31m49[0m
+[0m--- 0x4200940d: [0;33mapp_main[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m195[0m
+[0m--- 0x4201eb67: [0;33mmain_task[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m208[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40375990: [0;33mesp_restart_noos[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c[0m[0m:[1;31m160[0m
+[0m
+Traceback (most recent call last):
+  File "D:\esp\.espressif\v5.3.4\esp-idf\tools/idf_monitor.py", line 11, in <module>
+    sys.exit(subprocess.run([sys.executable, '-m', 'esp_idf_monitor'] + sys.argv[1:]).returncode)
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1214, in communicate
+    self.wait()
+    ~~~~~~~~~^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1280, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1606, in _wait
+    result = _winapi.WaitForSingleObject(self._handle,
+                                         timeout_millis)
+KeyboardInterrupt

@@ -1,0 +1,54 @@
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM8 instead...[0m
+[0;33m--- esp-idf-monitor 1.9.0 on \\.\COM8 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4037816b: [0;33mesp_crosscore_int_send[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m109[0m
+[0m--- 0x403781c5: [0;33mesp_crosscore_int_send_yield[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m120[0m
+[0m--- 0x4037c572: [0;33mvTaskDelay[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m1588[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0;33m--- To exit from IDF monitor please use "Ctrl+]". Alternatively, you can use Ctrl+T Ctrl+X to exit.[0m
+[0m--- 0x40378152: [0;33mesp_crosscore_isr[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m73[0m
+[0m--- 0x40377285: [0;33m_xt_lowint1[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1240[0m
+[0m--- 0x4200927f: [0;33mcdc_handler_task[0m[0m at [0;32mC:/Users/PC/Desktop/ChaseMeUp_FW/main/main.c[0m[0m:[1;31m107[0m
+[0m--- 0x4037a981: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/esp/.espressif/v5.3.4/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m
+Traceback (most recent call last):
+  File "D:\esp\.espressif\v5.3.4\esp-idf\tools/idf_monitor.py", line 11, in <module>
+    sys.exit(subprocess.run([sys.executable, '-m', 'esp_idf_monitor'] + sys.argv[1:]).returncode)
+             ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1214, in communicate
+    self.wait()
+    ~~~~~~~~~^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1280, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\PC\scoop\apps\python313\current\Lib\subprocess.py", line 1606, in _wait
+    result = _winapi.WaitForSingleObject(self._handle,
+                                         timeout_millis)
+KeyboardInterrupt
